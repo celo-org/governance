@@ -76,7 +76,7 @@ Key stakeholders in Celo's governance process include Proposal Creators, Celo Go
 	<summary>When and where do votes happen?</summary>
 
 &nbsp;
-Discussions about changes to the protocol happen on forum.celo.org and are announced in the Celo Discord [#📢︱governance-announc channel](https://discord.gg/celo). Token holders can vote on on-chain proposals at [Celo Mondo](https://mondo.celo.org/).
+Discussions about changes to the protocol happen on forum.celo.org and are announced in the Celo Discord [#📢︱governance-announc channel](https://chat.celo.org). Token holders can vote on on-chain proposals at [Celo Mondo](https://mondo.celo.org/).
 </details>
 
 <details>
@@ -154,7 +154,7 @@ Celo governance is community-driven, and because of that, a lot of the tips belo
 1. **Create Draft Proposal:** Make a GitHub account, fork the governance repository, and draft a proposal. The CGP template can be found [here](https://github.com/celo-org/governance/blob/main/CGPs/cgp-template.md).
 1. **Get Community Feedback:** This step should be the main feedback-gathering effort and will be crucial to finalizing your draft into a version you’re confident has broad support.
     1. Post the draft proposal in the [Celo Forum](https://forum.celo.org) with the templates at [celocommunityfund.xyz](https://www.celocommunityfund.xyz/#/how) and get feedback on the draft from the community. The Celo Forum is the main place for discussion of governance proposals.
-    1. Let people in [Discord](https://chat.celo.org/), [Celo Twitter community](https://twitter.com/CeloOrg), and [Celo Telegram groups](https://t.me/celoplatform) know about the discussion in the Celo Forum and encourage them to contribute their feedback. Consider posting in the [#🗳︱governance-general](https://discord.gg/celo) channel on Discord.
+    1. Let people in [Discord](https://chat.celo.org/), [Celo Twitter community](https://twitter.com/CeloOrg), and [Celo Telegram groups](https://t.me/celoplatform) know about the discussion in the Celo Forum and encourage them to contribute their feedback. Consider posting in the [#🗳︱governance-general](https://chat.celo.org) channel on Discord.
 1. **Discuss on Governance Call:** Give people a chance to discuss the proposal in real time on a governance call. To get an item on the agenda, ask for a slot on the [GitHub issue](https://github.com/celo-org/governance/issues) for the next call or on its post in the [Governance Calls category](https://forum.celo.org/c/governance/governance-calls/34) of the Celo Forum. This will give stakeholders a final opportunity to contribute their opinion before you submit the proposal on-chain. To ensure the conversation is as effective as possible, announce the call in all active conversations (e.g., the forum and Discord).
 1. **Pre-Vote Outreach:** Give the community a heads-up about the timing of the vote, so they're ready when it happens.
 </details>
